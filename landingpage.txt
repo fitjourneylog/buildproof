@@ -1,0 +1,890 @@
+Build a polished LOCAL static landing page for BuildProof.
+
+IMPORTANT:
+This is for a live Founder Games campaign presentation TODAY.
+
+Do not build Next.js.
+Do not build a backend.
+Do not add unnecessary dependencies.
+
+Create:
+- index.html
+- styles.css
+- script.js
+
+The page must run locally and work as a normal static website.
+
+First inspect the current Landing_page directory.
+
+There are already TWO generated infographic images in this directory:
+1. a BEFORE BuildProof image showing the Site Manager overwhelmed by fragmented communication
+2. an AFTER BuildProof image showing BuildProof AI Assistant clarifying missing information with each stakeholder
+
+Find the actual filenames yourself and use those existing images.
+Do not generate replacements.
+
+==================================================
+CORE CREATIVE DIRECTION
+==================================================
+
+This page should NOT look like generic AI SaaS.
+
+Avoid:
+- purple gradients
+- glowing AI graphics
+- centered generic SaaS hero
+- excessive rounded feature cards
+- generic "revolutionise your workflow" copy
+- robot/brain AI imagery
+- meaningless AI buzzwords
+
+BuildProof should look inspired by:
+
+- architectural blueprints
+- engineering drawings
+- construction plans
+- field annotations
+- technical documentation
+- inspection marks
+
+Visual feeling:
+
+CALM
+PRECISE
+ENGINEERED
+TRUSTWORTHY
+CONTROLLED
+
+The site should feel like a modern digital blueprint.
+
+==================================================
+TYPOGRAPHY
+==================================================
+
+Use Google Fonts:
+
+IBM Plex Sans
+IBM Plex Mono
+
+Use IBM Plex Sans for:
+- headings
+- paragraphs
+- UI text
+
+Use IBM Plex Mono selectively for:
+- labels
+- numbers
+- defect IDs
+- technical annotations
+- section numbers
+
+Typography should feel architectural and technical.
+
+Large headlines should be strong but not flashy.
+
+==================================================
+COLOUR SYSTEM
+==================================================
+
+Main design is BLUE + WHITE.
+
+Suggested variables:
+
+--blueprint-dark: #123A63;
+--blueprint-primary: #175A97;
+--blueprint-mid: #4F86B5;
+--blueprint-light: #EAF3FA;
+--paper: #F8FBFD;
+--ink: #162638;
+--muted: #60758A;
+
+Use:
+
+--problem: #D64545;
+
+only for:
+- errors
+- missing information
+- reopened
+- BEFORE pain points
+
+Use:
+
+--verified: #25805C;
+
+only for:
+- verified
+- success
+- approved close-out
+
+Do NOT overuse green.
+
+==================================================
+BACKGROUND VISUAL LANGUAGE
+==================================================
+
+Add a very subtle blueprint grid in some sections using CSS.
+
+Possible technique:
+
+background-image:
+linear-gradient(...),
+linear-gradient(...)
+
+Keep it VERY subtle.
+
+The page should still feel comfortable and clean.
+
+Use occasional:
+- measurement marks
+- technical labels
+- thin blueprint lines
+- coordinates
+- small arrows
+- drawing references
+
+But do not make it visually noisy.
+
+==================================================
+PAGE BEHAVIOUR
+==================================================
+
+This should behave like:
+
+A WEBSITE
++
+A SCROLLABLE PITCH DECK
+
+Each major section should approximately fill one viewport:
+
+min-height: 100vh;
+
+Use:
+
+scroll-snap-type: y proximity;
+
+or mandatory only if it still feels natural.
+
+Each section:
+
+scroll-snap-align: start;
+
+IMPORTANT:
+
+The page must remain one continuous vertical document.
+
+If someone creates a full-page screenshot from top to bottom,
+all sections must appear naturally in sequence.
+
+DO NOT build:
+- horizontal slides
+- carousel
+- hidden pages
+- separate routes
+
+==================================================
+NAVIGATION
+==================================================
+
+Add a minimal fixed navigation.
+
+Left:
+
+BuildProof wordmark
+
+Right:
+
+Problem
+How It Works
+AI Assistant
+Proof
+Try Demo
+
+Navigation links smoothly scroll to sections.
+
+Also add a subtle vertical section indicator on desktop if easy.
+
+Keyboard support:
+
+ArrowDown / PageDown / Space
+→ scroll to next section
+
+ArrowUp / PageUp
+→ previous section
+
+Do not interfere with normal scrolling excessively.
+
+==================================================
+SECTION 1 — HERO
+==================================================
+
+This must be very strong and minimal.
+
+Small mono label:
+
+CONSTRUCTION DEFECT CLOSE-OUT
+
+Main headline:
+
+STOP
+CHASING
+DEFECTS.
+
+Make this large.
+
+Potential line arrangement:
+
+STOP
+CHASING
+DEFECTS.
+
+Use blueprint blue.
+
+One word can be visually outlined or annotated,
+but do not make it gimmicky.
+
+Supporting text:
+
+BuildProof handles the admin before it reaches you.
+
+AI checks what's missing, organises the evidence,
+and prepares each defect for Site Manager review.
+
+Primary CTA:
+
+TRY THE DEMO →
+
+Secondary small text:
+
+AI prepares. You decide.
+
+Also show somewhere:
+
+BuildProof
+
+Snap it. Assign it. Prove it. Close it.
+
+DO NOT overcrowd this screen.
+
+==================================================
+SECTION 2 — THE REAL PROBLEM
+==================================================
+
+Small label:
+
+THE DEFECT ISN'T THE WHOLE PROBLEM.
+
+Headline:
+
+THE CHASING IS.
+
+Text:
+
+Construction defects are already being found.
+
+The problem is everything that happens next:
+
+Who owns it?
+Where exactly is it?
+Is there enough evidence?
+Which version is correct?
+Is it really ready for review?
+
+Then show four concise facts from the challenge data:
+
+184
+OPEN DEFECTS
+
+31%
+START WITHOUT A CLEAR OWNER
+
+22%
+ARE REOPENED
+
+9.4 DAYS
+TO VERIFIED CLOSE-OUT
+
+Use technical large-number typography.
+
+Do not fabricate additional data.
+
+==================================================
+SECTION 3 — BEFORE BUILDPROOF
+==================================================
+
+This section should strongly feature the existing BEFORE illustration.
+
+Layout:
+
+left/top:
+short copy
+
+right/bottom:
+large BEFORE image
+
+Headline:
+
+ONE ISSUE.
+TOO MANY QUESTIONS.
+
+Supporting line:
+
+The Site Manager becomes the human integration layer.
+
+Then three short points:
+
+Information is scattered.
+Context is incomplete.
+Everyone has a different version of "done".
+
+Show the BEFORE generated image large and readable.
+
+Do not put it inside a tiny generic SaaS card.
+
+Let the illustration breathe.
+
+==================================================
+SECTION 4 — THE KEY INSIGHT
+==================================================
+
+Minimal text-heavy section.
+
+Small label:
+
+THE SHIFT
+
+Large statement:
+
+AI SHOULD NOT
+MAKE THE DECISION.
+
+AI SHOULD MAKE
+THE DECISION READY.
+
+Emphasise:
+
+DECISION READY.
+
+Supporting copy:
+
+BuildProof does the work before the Site Manager has to:
+
+READ
+CHECK
+CLARIFY
+ORGANISE
+PREPARE
+
+Then:
+
+The Site Manager reviews,
+decides,
+verifies,
+and stays accountable.
+
+Bottom line:
+
+AI prepares.
+Humans decide.
+
+This is a major brand / philosophy screen.
+
+==================================================
+SECTION 5 — AFTER BUILDPROOF
+==================================================
+
+Use the existing AFTER generated illustration as the hero visual.
+
+Headline:
+
+LESS CHASING.
+MORE CONTROL.
+
+Supporting text:
+
+BuildProof AI Assistant asks the questions
+people forget to ask.
+
+It finds missing context,
+collects the right evidence,
+and keeps every participant working from one shared record.
+
+Display AFTER image very large.
+
+Add three short outcome labels below or beside it:
+
+CLEAR CONTEXT
+
+RIGHT EVIDENCE
+
+ONE SHARED RECORD
+
+==================================================
+SECTION 6 — HOW IT WORKS
+==================================================
+
+This section should feel like an engineering process diagram,
+not feature cards.
+
+Headline:
+
+FROM SITE ISSUE
+TO DECISION-READY.
+
+Horizontal on desktop / vertical on mobile:
+
+01
+SNAP
+
+Photo the issue.
+
+→
+
+02
+MARK
+
+Show exactly where.
+
+→
+
+03
+SAY
+
+Speak or type naturally.
+
+→
+
+04
+AI CLARIFIES
+
+Find missing context.
+
+→
+
+05
+ASSIGN
+
+Human confirms ownership.
+
+→
+
+06
+PROVE
+
+Collect required evidence.
+
+→
+
+07
+VERIFY
+
+Authorised human closes it.
+
+Use thin blueprint-style connecting lines.
+
+Important text below:
+
+Reported complete
+≠
+Verified closed.
+
+==================================================
+SECTION 7 — AI ASSISTANT
+==================================================
+
+Headline:
+
+BUILDPROOF ASKS
+BEFORE YOU HAVE TO.
+
+Show a visual conversation / question pattern.
+
+Example 1:
+
+SITE INPUT
+
+"Level 3 meeting room wall needs touching up."
+
+BuildProof AI:
+
+Which meeting room?
+
+Can you mark it on the floor plan?
+
+Who is the responsible trade?
+
+What evidence will be required for close-out?
+
+Example 2:
+
+SUBCONTRACTOR
+
+"My team says it was completed Friday."
+
+BuildProof AI:
+
+Please upload completion evidence.
+
+Which exact area was completed?
+
+When was the work completed?
+
+Who completed the work?
+
+Then show:
+
+INCOMPLETE INFORMATION
+
+↓
+
+AI CLARIFICATION
+
+↓
+
+DECISION-READY RECORD
+
+This is the core AI-native section.
+
+==================================================
+SECTION 8 — SPATIAL CONTEXT
+==================================================
+
+Headline:
+
+DON'T JUST KNOW
+WHAT IS OPEN.
+
+KNOW WHERE IT IS.
+
+Create a blueprint / floor-plan inspired visual.
+
+If an existing sample floor-plan image is available in the directory,
+use it.
+
+Otherwise create a simplified CSS/SVG floor-plan-like placeholder.
+
+Do NOT use external random images.
+
+Show example defect pins:
+
+D-121
+REOPENED
+
+D-142
+AWAITING VERIFICATION
+
+D-132
+WAITING EVIDENCE
+
+Explain:
+
+BuildProof links defects to the project plan,
+so location becomes part of the defect record.
+
+Photo
++
+Voice
++
+Plan location
++
+Workflow context
+
+→
+
+Structured defect
+
+Small disclaimer:
+
+Spatial context supports workflow.
+It does not replace engineering judgement.
+
+==================================================
+SECTION 9 — PROOF & GOVERNANCE
+==================================================
+
+Headline:
+
+"DONE"
+IS NOT
+CLOSED.
+
+Then visually show:
+
+CONTRACTOR
+
+REPORT COMPLETE
+
+↓
+
+BUILDPROOF
+
+EVIDENCE READY
+
+↓
+
+SITE MANAGER
+
+VERIFY & CLOSE
+
+↓
+
+VERIFIED CLOSED
+
+Explain:
+
+BuildProof can check whether the required information
+and evidence are present.
+
+It does NOT decide whether construction work is safe,
+compliant, or professionally acceptable.
+
+Human verification remains mandatory.
+
+Include:
+
+AI prepares.
+Humans decide.
+
+==================================================
+SECTION 10 — SITE MANAGER OUTCOME
+==================================================
+
+Headline:
+
+GET BACK
+TO MANAGING
+THE SITE.
+
+Then four large outcomes:
+
+LESS
+CHASING
+
+CLEARER
+OWNERSHIP
+
+BETTER
+VISIBILITY
+
+MORE
+CONTROL
+
+Supporting sentence:
+
+BuildProof removes some of the preparation work,
+so Site Managers can focus on coordination,
+quality and delivery.
+
+Avoid claiming unrealistic productivity improvements.
+
+==================================================
+SECTION 11 — CTA
+==================================================
+
+This should be very simple.
+
+Blueprint-blue background.
+White typography.
+
+Small label:
+
+BUILDPROOF
+
+Main headline:
+
+STOP CHASING.
+START REVIEWING.
+
+Text:
+
+See how BuildProof turns messy site information
+into a decision-ready defect workflow.
+
+Large button:
+
+TRY THE DEMO →
+
+Secondary:
+
+AI prepares.
+You decide.
+
+Tagline at bottom:
+
+Snap it.
+Assign it.
+Prove it.
+Close it.
+
+==================================================
+INTERACTIONS
+==================================================
+
+Add subtle scroll-triggered animations.
+
+Examples:
+
+- technical line drawing reveals
+- text fades upward slightly
+- numbers count in gently if easy
+- diagram arrows draw in
+- images reveal softly
+
+Do NOT use:
+- bouncing
+- flashy 3D
+- excessive parallax
+- spinning cards
+
+Animation should feel engineered.
+
+Respect prefers-reduced-motion.
+
+==================================================
+RESPONSIVE DESIGN
+==================================================
+
+Desktop presentation is important.
+
+Optimise primarily for:
+
+1440x900
+1920x1080
+
+But it must also work on mobile.
+
+On mobile:
+- stack diagrams vertically
+- maintain readable typography
+- keep images full width
+- remove unnecessary decorative blueprint details
+
+==================================================
+IMAGE HANDLING
+==================================================
+
+Inspect the Landing_page directory for the two generated BEFORE/AFTER images.
+
+Use relative paths.
+
+Example:
+
+<img src="./actual-file-name.png">
+
+Do NOT base64 encode the images.
+
+Use:
+object-fit: contain;
+
+Ensure the full illustrations remain readable and are not cropped.
+
+==================================================
+CTA BEHAVIOUR
+==================================================
+
+TRY THE DEMO button does not need a real backend.
+
+If there is a local BuildProof prototype running,
+allow easy configuration of its URL in script.js.
+
+Example:
+
+const DEMO_URL = "http://localhost:3000";
+
+Click:
+
+TRY THE DEMO
+
+→ open DEMO_URL
+
+If not available:
+scroll to a small prototype preview / show a tasteful demo modal.
+
+Do not create fake signup flows.
+
+==================================================
+CONTENT STYLE
+==================================================
+
+Use short sentences.
+
+Avoid buzzwords.
+
+Do not repeatedly say:
+AI-powered
+innovative
+revolutionary
+seamless
+next-generation
+
+Use language that sounds like construction workflow.
+
+Key vocabulary:
+
+Site Manager
+defect
+owner
+location
+evidence
+close-out
+verification
+handover
+review
+subcontractor
+project plan
+
+==================================================
+MOST IMPORTANT COPY
+==================================================
+
+Use these consistently:
+
+STOP CHASING DEFECTS.
+
+BuildProof handles the admin before it reaches you.
+
+AI prepares. You decide.
+
+Reported complete ≠ Verified closed.
+
+Less chasing. More control.
+
+"Done" is not closed.
+
+Stop chasing. Start reviewing.
+
+TRY THE DEMO →
+
+==================================================
+FINAL REQUIREMENTS
+==================================================
+
+The finished website must:
+
+- run locally
+- require no build process
+- work by opening through a simple local HTTP server
+- use existing images
+- use Google Fonts
+- use blue/white blueprint design
+- have viewport-sized storytelling sections
+- support smooth scrolling
+- support full-page long screenshots
+- look intentionally designed rather than AI-generated
+- have no console errors
+- work at 1440x900
+- remain readable at 1920x1080
+- work reasonably on mobile
+
+After building:
+
+1. Inspect the actual image filenames.
+2. Implement all sections.
+3. Open/test the page locally.
+4. Fix layout issues.
+5. Check images render.
+6. Check navigation and keyboard scrolling.
+7. Check full-page vertical flow.
+8. Do not stop at a written plan.
+
+BUILD THE PAGE.
