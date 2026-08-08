@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BuildProof — Stop Chasing Defects</title>
+  <meta name="description" content="BuildProof handles the admin before it reaches you. AI prepares. You decide." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Navigation -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__wordmark" aria-label="BuildProof home">
+      <span class="nav__mark">BP</span>
+      <span class="nav__name">BuildProof</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#problem">Problem</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#ai-assistant">AI Assistant</a>
+      <a href="#proof">Proof</a>
+      <button type="button" class="nav__cta demo-trigger">Try Demo</button>
+    </nav>
+    <button type="button" class="nav__menu" id="nav-menu" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Vertical section indicator (desktop) -->
+  <aside class="section-indicator" aria-hidden="true">
+    <div class="section-indicator__track">
+      <span class="section-indicator__dot" data-section="hero"></span>
+      <span class="section-indicator__dot" data-section="problem"></span>
+      <span class="section-indicator__dot" data-section="before"></span>
+      <span class="section-indicator__dot" data-section="insight"></span>
+      <span class="section-indicator__dot" data-section="after"></span>
+      <span class="section-indicator__dot" data-section="how-it-works"></span>
+      <span class="section-indicator__dot" data-section="ai-assistant"></span>
+      <span class="section-indicator__dot" data-section="spatial"></span>
+      <span class="section-indicator__dot" data-section="proof"></span>
+      <span class="section-indicator__dot" data-section="outcome"></span>
+      <span class="section-indicator__dot" data-section="cta"></span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <!-- SECTION 1 — HERO -->
+    <section class="section section--hero" id="hero" data-section="hero">
+      <div class="section__inner hero">
+        <div class="hero__content">
+          <p class="label reveal">Construction Defect Close-Out</p>
+          <h1 class="hero__title reveal">
+            <span class="hero__line">Stop</span>
+            <span class="hero__line hero__line--outline">Chasing</span>
+            <span class="hero__line">Defects.</span>
+          </h1>
+          <p class="hero__support reveal">
+            BuildProof handles the admin before it reaches you.<br />
+            AI checks what's missing, organises the evidence,<br />
+            and prepares each defect for Site Manager review.
+          </p>
+          <div class="hero__actions reveal">
+            <button type="button" class="btn btn--primary demo-trigger">
+              Try the Demo <span class="btn__arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="hero__tagline">AI prepares. You decide.</p>
+          </div>
+        </div>
+        <div class="hero__meta reveal">
+          <div class="hero__brand">
+            <span class="hero__brand-name">BuildProof</span>
+            <span class="hero__brand-tag">Snap it. Assign it. Prove it. Close it.</span>
+          </div>
+          <div class="hero__coords mono" aria-hidden="true">
+            <span>REF: BP-001</span>
+            <span>A1 · 1:100</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__grid" aria-hidden="true"></div>
+    </section>
+
+    <!-- SECTION 2 — THE REAL PROBLEM -->
+    <section class="section section--problem" id="problem" data-section="problem">
+      <div class="section__inner">
+        <div class="problem__header">
+          <p class="label reveal">The defect isn't the whole problem.</p>
+          <h2 class="headline reveal">The chasing is.</h2>
+          <div class="problem__copy reveal">
+            <p>Construction defects are already being found.</p>
+            <p>The problem is everything that happens next:</p>
+            <ul class="problem__questions mono">
+              <li>Who owns it?</li>
+              <li>Where exactly is it?</li>
+              <li>Is there enough evidence?</li>
+              <li>Which version is correct?</li>
+              <li>Is it really ready for review?</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stats reveal">
+          <div class="stat">
+            <span class="stat__num mono" data-count="184">0</span>
+            <span class="stat__label">Open Defects</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num mono" data-count="31" data-suffix="%">0</span>
+            <span class="stat__label">Start without a clear owner</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num mono" data-count="22" data-suffix="%">0</span>
+            <span class="stat__label">Are reopened</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num mono" data-count="9.4" data-decimals="1">0</span>
+            <span class="stat__label">Days to verified close-out</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — BEFORE BUILDPROOF -->
+    <section class="section section--before" id="before" data-section="before">
+      <div class="section__inner before">
+        <div class="before__copy">
+          <p class="label reveal">Before BuildProof</p>
+          <h2 class="headline reveal">One issue.<br />Too many questions.</h2>
+          <p class="lead reveal">The Site Manager becomes the human integration layer.</p>
+          <ul class="point-list reveal">
+            <li>Information is scattered.</li>
+            <li>Context is incomplete.</li>
+            <li>Everyone has a different version of “done”.</li>
+          </ul>
+        </div>
+        <figure class="before__figure reveal">
+          <img src="./Before.png" alt="Site Manager overwhelmed by fragmented communication across stakeholders" class="figure-img" width="1200" height="900" />
+          <figcaption class="figure-cap mono">FIG. 01 — Fragmented communication</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — THE KEY INSIGHT -->
+    <section class="section section--insight" id="insight" data-section="insight">
+      <div class="section__inner insight">
+        <p class="label reveal">The Shift</p>
+        <h2 class="insight__statement reveal">
+          <span class="insight__line">AI should not</span>
+          <span class="insight__line">make the decision.</span>
+          <span class="insight__line insight__line--emph">AI should make</span>
+          <span class="insight__line insight__line--emph">the decision ready.</span>
+        </h2>
+        <div class="insight__body reveal">
+          <p>BuildProof does the work before the Site Manager has to:</p>
+          <ul class="insight__verbs mono">
+            <li>Read</li>
+            <li>Check</li>
+            <li>Clarify</li>
+            <li>Organise</li>
+            <li>Prepare</li>
+          </ul>
+          <p class="insight__human">
+            The Site Manager reviews, decides, verifies, and stays accountable.
+          </p>
+          <p class="insight__bottom">
+            <span>AI prepares.</span>
+            <span>Humans decide.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — AFTER BUILDPROOF -->
+    <section class="section section--after" id="after" data-section="after">
+      <div class="section__inner after">
+        <div class="after__header">
+          <p class="label reveal">After BuildProof</p>
+          <h2 class="headline reveal">Less chasing.<br />More control.</h2>
+          <p class="lead reveal">
+            BuildProof AI Assistant asks the questions people forget to ask.
+            It finds missing context, collects the right evidence,
+            and keeps every participant working from one shared record.
+          </p>
+        </div>
+        <figure class="after__figure reveal">
+          <img src="./After.png" alt="BuildProof AI Assistant clarifying missing information with each stakeholder" class="figure-img" width="1200" height="900" />
+          <figcaption class="figure-cap mono">FIG. 02 — Shared record, clear ownership</figcaption>
+        </figure>
+        <div class="after__outcomes reveal">
+          <div class="outcome-tag">
+            <span class="outcome-tag__mark mono">01</span>
+            <span>Clear Context</span>
+          </div>
+          <div class="outcome-tag">
+            <span class="outcome-tag__mark mono">02</span>
+            <span>Right Evidence</span>
+          </div>
+          <div class="outcome-tag">
+            <span class="outcome-tag__mark mono">03</span>
+            <span>One Shared Record</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 — HOW IT WORKS -->
+    <section class="section section--process" id="how-it-works" data-section="how-it-works">
+      <div class="section__inner process">
+        <div class="process__header">
+          <p class="label reveal">How It Works</p>
+          <h2 class="headline reveal">From site issue<br />to decision-ready.</h2>
+        </div>
+        <ol class="process__steps reveal">
+          <li class="step">
+            <span class="step__num mono">01</span>
+            <span class="step__title">Snap</span>
+            <span class="step__desc">Photo the issue.</span>
+          </li>
+          <li class="step__arrow" aria-hidden="true">
+            <svg viewBox="0 0 40 12" fill="none"><path d="M0 6h36M32 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+          </li>
+          <li class="step">
+            <span class="step__num mono">02</span>
+            <span class="step__title">Mark</span>
+            <span class="step__desc">Show exactly where.</span>
+          </li>
+          <li class="step__arrow" aria-hidden="true">
+            <svg viewBox="0 0 40 12" fill="none"><path d="M0 6h36M32 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+          </li>
+          <li class="step">
+            <span class="step__num mono">03</span>
+            <span class="step__title">Say</span>
+            <span class="step__desc">Speak or type naturally.</span>
+          </li>
+          <li class="step__arrow" aria-hidden="true">
+            <svg viewBox="0 0 40 12" fill="none"><path d="M0 6h36M32 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+          </li>
+          <li class="step">
+            <span class="step__num mono">04</span>
+            <span class="step__title">AI Clarifies</span>
+            <span class="step__desc">Find missing context.</span>
+          </li>
+          <li class="step__arrow" aria-hidden="true">
+            <svg viewBox="0 0 40 12" fill="none"><path d="M0 6h36M32 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+          </li>
+          <li class="step">
+            <span class="step__num mono">05</span>
+            <span class="step__title">Assign</span>
+            <span class="step__desc">Human confirms ownership.</span>
+          </li>
+          <li class="step__arrow" aria-hidden="true">
+            <svg viewBox="0 0 40 12" fill="none"><path d="M0 6h36M32 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+          </li>
+          <li class="step">
+            <span class="step__num mono">06</span>
+            <span class="step__title">Prove</span>
+            <span class="step__desc">Collect required evidence.</span>
+          </li>
+          <li class="step__arrow" aria-hidden="true">
+            <svg viewBox="0 0 40 12" fill="none"><path d="M0 6h36M32 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+          </li>
+          <li class="step">
+            <span class="step__num mono">07</span>
+            <span class="step__title">Verify</span>
+            <span class="step__desc">Authorised human closes it.</span>
+          </li>
+        </ol>
+        <p class="process__equation reveal mono">
+          <span>Reported complete</span>
+          <span class="process__neq">≠</span>
+          <span>Verified closed.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 7 — AI ASSISTANT -->
+    <section class="section section--ai" id="ai-assistant" data-section="ai-assistant">
+      <div class="section__inner ai">
+        <div class="ai__header">
+          <p class="label reveal">AI Assistant</p>
+          <h2 class="headline reveal">BuildProof asks<br />before you have to.</h2>
+        </div>
+        <div class="ai__examples reveal">
+          <article class="convo">
+            <header class="convo__role mono">Site Input</header>
+            <p class="convo__quote">“Level 3 meeting room wall needs touching up.”</p>
+            <div class="convo__ai">
+              <span class="convo__ai-label mono">BuildProof AI</span>
+              <ul class="convo__questions">
+                <li>Which meeting room?</li>
+                <li>Can you mark it on the floor plan?</li>
+                <li>Who is the responsible trade?</li>
+                <li>What evidence will be required for close-out?</li>
+              </ul>
+            </div>
+          </article>
+          <article class="convo">
+            <header class="convo__role mono">Subcontractor</header>
+            <p class="convo__quote">“My team says it was completed Friday.”</p>
+            <div class="convo__ai">
+              <span class="convo__ai-label mono">BuildProof AI</span>
+              <ul class="convo__questions">
+                <li>Please upload completion evidence.</li>
+                <li>Which exact area was completed?</li>
+                <li>When was the work completed?</li>
+                <li>Who completed the work?</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="ai__flow reveal mono">
+          <span class="ai__flow-step ai__flow-step--problem">Incomplete information</span>
+          <span class="ai__flow-arrow" aria-hidden="true">↓</span>
+          <span class="ai__flow-step">AI clarification</span>
+          <span class="ai__flow-arrow" aria-hidden="true">↓</span>
+          <span class="ai__flow-step ai__flow-step--ready">Decision-ready record</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8 — SPATIAL CONTEXT -->
+    <section class="section section--spatial" id="spatial" data-section="spatial">
+      <div class="section__inner spatial">
+        <div class="spatial__copy">
+          <p class="label reveal">Spatial Context</p>
+          <h2 class="headline reveal">
+            Don’t just know<br />what is open.<br />
+            <span class="headline__accent">Know where it is.</span>
+          </h2>
+          <p class="lead reveal">
+            BuildProof links defects to the project plan,
+            so location becomes part of the defect record.
+          </p>
+          <div class="spatial__formula reveal mono">
+            <span>Photo</span><span class="plus">+</span>
+            <span>Voice</span><span class="plus">+</span>
+            <span>Plan location</span><span class="plus">+</span>
+            <span>Workflow context</span>
+            <span class="arrow">→</span>
+            <span class="result">Structured defect</span>
+          </div>
+          <p class="spatial__disclaimer reveal">
+            Spatial context supports workflow. It does not replace engineering judgement.
+          </p>
+        </div>
+        <div class="floorplan reveal" aria-label="Simplified floor plan with defect pins">
+          <svg class="floorplan__svg" viewBox="0 0 480 360" role="img" aria-labelledby="floorplan-title">
+            <title id="floorplan-title">Project floor plan with defect locations</title>
+            <!-- Grid -->
+            <defs>
+              <pattern id="fp-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#4F86B5" stroke-width="0.4" opacity="0.35"/>
+              </pattern>
+            </defs>
+            <rect width="480" height="360" fill="#EAF3FA"/>
+            <rect width="480" height="360" fill="url(#fp-grid)"/>
+            <!-- Outer wall -->
+            <rect x="24" y="24" width="432" height="312" fill="none" stroke="#123A63" stroke-width="2.5"/>
+            <!-- Rooms -->
+            <line x1="24" y1="140" x2="280" y2="140" stroke="#123A63" stroke-width="1.5"/>
+            <line x1="280" y1="24" x2="280" y2="336" stroke="#123A63" stroke-width="1.5"/>
+            <line x1="280" y1="200" x2="456" y2="200" stroke="#123A63" stroke-width="1.5"/>
+            <line x1="160" y1="140" x2="160" y2="336" stroke="#123A63" stroke-width="1.5"/>
+            <line x1="24" y1="240" x2="160" y2="240" stroke="#123A63" stroke-width="1.5"/>
+            <!-- Door gaps (white breaks) -->
+            <line x1="100" y1="140" x2="130" y2="140" stroke="#EAF3FA" stroke-width="3"/>
+            <line x1="280" y1="80" x2="280" y2="110" stroke="#EAF3FA" stroke-width="3"/>
+            <line x1="280" y1="250" x2="280" y2="280" stroke="#EAF3FA" stroke-width="3"/>
+            <line x1="160" y1="180" x2="160" y2="210" stroke="#EAF3FA" stroke-width="3"/>
+            <!-- Room labels -->
+            <text x="90" y="90" class="fp-label" fill="#60758A" font-size="11" font-family="IBM Plex Mono, monospace">L3-MEETING-A</text>
+            <text x="180" y="200" class="fp-label" fill="#60758A" font-size="11" font-family="IBM Plex Mono, monospace">CORRIDOR</text>
+            <text x="70" y="290" class="fp-label" fill="#60758A" font-size="11" font-family="IBM Plex Mono, monospace">STORE</text>
+            <text x="340" y="120" class="fp-label" fill="#60758A" font-size="11" font-family="IBM Plex Mono, monospace">L3-MEETING-B</text>
+            <text x="340" y="270" class="fp-label" fill="#60758A" font-size="11" font-family="IBM Plex Mono, monospace">OPEN PLAN</text>
+            <!-- Dimension marks -->
+            <text x="30" y="18" fill="#4F86B5" font-size="9" font-family="IBM Plex Mono, monospace">A1 · 1:100</text>
+            <text x="400" y="352" fill="#4F86B5" font-size="9" font-family="IBM Plex Mono, monospace">LEVEL 03</text>
+            <!-- Defect pins -->
+            <g class="pin pin--reopened" transform="translate(110, 95)">
+              <circle r="8" fill="#D64545"/>
+              <circle r="12" fill="none" stroke="#D64545" stroke-width="1" opacity="0.5"/>
+              <text y="28" text-anchor="middle" fill="#D64545" font-size="10" font-family="IBM Plex Mono, monospace" font-weight="600">D-121</text>
+              <text y="40" text-anchor="middle" fill="#D64545" font-size="8" font-family="IBM Plex Mono, monospace">REOPENED</text>
+            </g>
+            <g class="pin pin--awaiting" transform="translate(360, 150)">
+              <circle r="8" fill="#175A97"/>
+              <circle r="12" fill="none" stroke="#175A97" stroke-width="1" opacity="0.5"/>
+              <text y="28" text-anchor="middle" fill="#175A97" font-size="10" font-family="IBM Plex Mono, monospace" font-weight="600">D-142</text>
+              <text y="40" text-anchor="middle" fill="#175A97" font-size="8" font-family="IBM Plex Mono, monospace">AWAITING VERIF.</text>
+            </g>
+            <g class="pin pin--waiting" transform="translate(90, 280)">
+              <circle r="8" fill="#4F86B5"/>
+              <circle r="12" fill="none" stroke="#4F86B5" stroke-width="1" opacity="0.5"/>
+              <text y="28" text-anchor="middle" fill="#123A63" font-size="10" font-family="IBM Plex Mono, monospace" font-weight="600">D-132</text>
+              <text y="40" text-anchor="middle" fill="#60758A" font-size="8" font-family="IBM Plex Mono, monospace">WAITING EVIDENCE</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9 — PROOF & GOVERNANCE -->
+    <section class="section section--proof" id="proof" data-section="proof">
+      <div class="section__inner proof">
+        <div class="proof__header">
+          <p class="label reveal">Proof &amp; Governance</p>
+          <h2 class="headline reveal">
+            “Done”<br />is not<br />closed.
+          </h2>
+        </div>
+        <div class="proof__pipeline reveal">
+          <div class="pipe-step">
+            <span class="pipe-step__actor mono">Contractor</span>
+            <span class="pipe-step__action">Report complete</span>
+          </div>
+          <div class="pipe-arrow" aria-hidden="true">↓</div>
+          <div class="pipe-step">
+            <span class="pipe-step__actor mono">BuildProof</span>
+            <span class="pipe-step__action">Evidence ready</span>
+          </div>
+          <div class="pipe-arrow" aria-hidden="true">↓</div>
+          <div class="pipe-step">
+            <span class="pipe-step__actor mono">Site Manager</span>
+            <span class="pipe-step__action">Verify &amp; close</span>
+          </div>
+          <div class="pipe-arrow" aria-hidden="true">↓</div>
+          <div class="pipe-step pipe-step--final">
+            <span class="pipe-step__actor mono">Outcome</span>
+            <span class="pipe-step__action">Verified closed</span>
+          </div>
+        </div>
+        <div class="proof__explain reveal">
+          <p>
+            BuildProof can check whether the required information
+            and evidence are present.
+          </p>
+          <p>
+            It does <strong>not</strong> decide whether construction work is safe,
+            compliant, or professionally acceptable.
+          </p>
+          <p class="proof__mandatory">Human verification remains mandatory.</p>
+          <p class="proof__motto">
+            <span>AI prepares.</span>
+            <span>Humans decide.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10 — SITE MANAGER OUTCOME -->
+    <section class="section section--outcome" id="outcome" data-section="outcome">
+      <div class="section__inner outcome">
+        <div class="outcome__header">
+          <p class="label reveal">For Site Managers</p>
+          <h2 class="headline reveal">Get back<br />to managing<br />the site.</h2>
+        </div>
+        <div class="outcome__grid reveal">
+          <div class="outcome-card">
+            <span class="outcome-card__top mono">Less</span>
+            <span class="outcome-card__main">Chasing</span>
+          </div>
+          <div class="outcome-card">
+            <span class="outcome-card__top mono">Clearer</span>
+            <span class="outcome-card__main">Ownership</span>
+          </div>
+          <div class="outcome-card">
+            <span class="outcome-card__top mono">Better</span>
+            <span class="outcome-card__main">Visibility</span>
+          </div>
+          <div class="outcome-card">
+            <span class="outcome-card__top mono">More</span>
+            <span class="outcome-card__main">Control</span>
+          </div>
+        </div>
+        <p class="outcome__support reveal">
+          BuildProof removes some of the preparation work,
+          so Site Managers can focus on coordination,
+          quality and delivery.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 11 — CTA -->
+    <section class="section section--cta" id="cta" data-section="cta">
+      <div class="section__inner cta">
+        <p class="label label--on-dark reveal">BuildProof</p>
+        <h2 class="cta__title reveal">Stop chasing.<br />Start reviewing.</h2>
+        <p class="cta__text reveal">
+          See how BuildProof turns messy site information
+          into a decision-ready defect workflow.
+        </p>
+        <button type="button" class="btn btn--light demo-trigger reveal">
+          Try the Demo <span class="btn__arrow" aria-hidden="true">→</span>
+        </button>
+        <p class="cta__secondary reveal">AI prepares. You decide.</p>
+        <p class="cta__tagline mono reveal">
+          Snap it. Assign it. Prove it. Close it.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Demo note (offline static page — no backend) -->
+  <div class="modal" id="demo-modal" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel" role="dialog" aria-labelledby="demo-modal-title" aria-modal="true">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close">×</button>
+      <p class="label" id="demo-modal-title">BuildProof</p>
+      <h3 class="modal__heading">Demo coming next</h3>
+      <p class="modal__body">
+        This landing page is fully offline. No server required.
+      </p>
+      <p class="modal__body">
+        When a prototype is ready, set <code class="mono">DEMO_URL</code> in
+        <code class="mono">script.js</code> to link “Try the Demo”.
+      </p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" data-close-modal>Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
